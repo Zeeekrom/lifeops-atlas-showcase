@@ -24,6 +24,11 @@
 
 展示版：示例数据，源码不公开。源码和代码导览可约看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。→ [公开版与私有版边界](#公开版与私有版边界) · [版权与条款](#版权与条款)
 
+> [!IMPORTANT]
+> **受邀资料室：这个项目的完整介绍。** 有本页没放的设计说明、数据和关键代码。第一次来请先申请，获批的邮箱才收得到登录验证码。
+>
+> [![申请查看](https://img.shields.io/badge/%E7%94%B3%E8%AF%B7%E6%9F%A5%E7%9C%8B-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已获批准？登录 →](https://img.shields.io/badge/%E5%B7%B2%E8%8E%B7%E6%89%B9%E5%87%86%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/p3/)
+
 ## 要解决的问题
 
 日历、表格和聊天窗口各记着事情的一部分。自己管一条联系人、活动、机会和求职的线，每天都要回答同样几个问题：

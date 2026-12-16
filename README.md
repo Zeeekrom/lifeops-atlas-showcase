@@ -24,6 +24,11 @@ A personal operations system: one checked record of contacts, follow-ups and opp
 
 Showcase only: synthetic data, source private. Source code and a code walk-through are available on request: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). → [Public versus private](#public-versus-private) · [Copyright and terms](#copyright-and-terms)
 
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/p3/)
+
 ## The problem
 
 A calendar, a spreadsheet and a chat window each hold part of the story. Running your own pipeline of contacts, events, opportunities and applications means answering the same questions every day:
