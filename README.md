@@ -2,7 +2,17 @@
 
 <p><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-A personal operations system: one checked record of contacts, follow-ups and opportunities; AI drafts, code decides, the owner sends.
+A personal operations system: one checked record of contacts, follow-ups and opportunities; AI drafts, code decides, the owner sends. **I use it daily**: one user, one computer.
+
+| | |
+|---|---|
+| **Problem** | Schedule, contacts, follow-ups and opportunities were spread across a calendar, a spreadsheet and chat windows, so every day meant piecing together again what is due and who I am waiting on; and each import from the spreadsheet could overwrite something I had corrected by hand. |
+| **What I built** | A single-user system: one database holds people, interactions, events, opportunities and to-dos, each fact with its source; scheduled syncs that call no AI model; an evening research run; web and phone screens. The research step is built on the open-source OpenClaw and the career-materials step reuses parts of Career Ops (both MIT-licensed); on top I added the checks that the model may rewrite only one paragraph of the resume, code decides what may be filled in, and nothing is ever submitted. |
+| **Key choice** | AI is deliberately kept from changing records: chat is read-only, edits go through checked forms, and I send every message and application myself. Imported spreadsheet rows count only as evidence; my own corrections are stored apart and win. |
+| **Results** | Running beside the original spreadsheet since 16 Sep 2026: 43 calendar days by the 29 Oct 2026 acceptance record (a date difference, not continuous uptime). In two recorded real-model runs on made-up data: 0 applications submitted, and four of the resume file's five parts identical byte for byte (compared file by file). |
+| **My part, AI's part** | AI coding agents (Claude Code, Codex) wrote the code. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. Here, checks in code decide whether a model's draft is used, and anything sent to another person is sent by me. |
+| **What went wrong, and limits** | One evening research run failed because the AI model it called had been withdrawn by its provider; I found out from the failure notice on my phone, and failed calls are now classified and reported, never silently switched to another provider. Limits: it runs on one computer of mine, not in the cloud; it has had one user, me; signed-in testing on real application forms is not done. |
+| **Tools** | TypeScript · PostgreSQL · Docker · Claude Code · Codex |
 
 <table>
 <tr>
