@@ -7,7 +7,7 @@ A personal operations system: one checked record of contacts, follow-ups and opp
 | | |
 |---|---|
 | **Problem** | Schedule, contacts, follow-ups and opportunities were spread across a calendar, a spreadsheet and chat windows, so every day meant piecing together again what is due and who I am waiting on; and each import from the spreadsheet could overwrite something I had corrected by hand. |
-| **What I built** | A single-user system: one database holds people, interactions, events, opportunities and to-dos, each fact with its source; scheduled syncs that call no AI model; an evening research run; web and phone screens. The research step is built on the open-source OpenClaw and the career-materials step reuses parts of Career Ops (both MIT-licensed); on top I added the checks that the model may rewrite only one paragraph of the resume, code decides what may be filled in, and nothing is ever submitted. |
+| **What I built** | A single-user system: one database holds people, interactions, events, opportunities and to-dos, each fact with its source; scheduled syncs that call no AI model; an evening research run (stopped since 10 December 2026; the cause is known, the fix is not done yet); web and phone screens. The research step is built on the open-source OpenClaw and the career-materials step reuses parts of Career Ops (both MIT-licensed); on top I added the checks that the model may rewrite only one paragraph of the resume, code decides what may be filled in, and nothing is ever submitted. |
 | **Key choice** | AI is deliberately kept from changing records: chat is read-only, edits go through checked forms, and I send every message and application myself. Imported spreadsheet rows count only as evidence; my own corrections are stored apart and win. |
 | **Results** | Running beside the original spreadsheet since 16 Sep 2026: 43 calendar days by the 29 Oct 2026 acceptance record (a date difference, not continuous uptime). In two recorded real-model runs on made-up data: 0 applications submitted, and four of the resume file's five parts identical byte for byte (compared file by file). |
 | **My part, AI's part** | AI coding agents (Claude Code, Codex) wrote the code. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. Here, checks in code decide whether a model's draft is used, and anything sent to another person is sent by me. |
@@ -73,7 +73,7 @@ The example is illustrative and contains no private contact or message.
 - **A failure leaves a request, not lost work.** The job is saved before the model is called; a failed call is classified and reported, never silently switched to another provider.
 - **A missing source stays missing.** A report cannot claim complete coverage when a required source failed.
 - **Real data is kept local.** Real records are stored on the owner's own computer, not in a cloud database; a model call receives only the records its task needs, and everything public here is synthetic.
-- **Automation runs on rules and leaves a record.** The evening research run starts on its own schedule, and follow-up dates and reminders come from fixed rules, but nothing goes to another person unless the owner sends it. Each run records which sources it read, what failed and whether its report was delivered.
+- **Automation runs on rules and leaves a record.** The evening research run is meant to start on its own schedule (it has not succeeded since 10 December 2026, and the fix is not done yet), and follow-up dates and reminders come from fixed rules, but nothing goes to another person unless the owner sends it. Each run records which sources it read, what failed and whether its report was delivered.
 
 ## The screens
 
@@ -88,8 +88,8 @@ From the synthetic demo: selected patterns, not screenshots of personal records.
 
 ## What it can and can't do today
 
-- **Working now** — one local installation used by its owner (shadow comparison since 16 Sep 2026): agenda and follow-ups, relationships, an evening research Radar, read-only chat over the records, career drafting with ordinary form prefill, IT support cases and a phone app with notifications.
-- **Not yet** — cloud deployment, a second device, signed-in acceptance on real application forms, and testing with other users.
+- **Working now** — one local installation used by its owner (shadow comparison since 16 Sep 2026): agenda and follow-ups, relationships, read-only chat over the records, career drafting with ordinary form prefill, IT support cases and a phone app with notifications.
+- **Not yet** — the evening research Radar running again (stopped since 10 December 2026), cloud deployment, a second device, signed-in acceptance on real application forms, and testing with other users.
 - **Not a product** — a personal, single-user system; not a cloud service or a team CRM. Dated counts from the 29 Oct 2026 acceptance record are in [`docs/operating-snapshot.json`](docs/operating-snapshot.json).
 
 ## Want the details?
