@@ -34,6 +34,10 @@ A personal operations system: one checked record of contacts, follow-ups and opp
 
 Showcase only: synthetic data, source private. Source code and a code walk-through are available on request: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). → [Public versus private](#public-versus-private) · [Copyright and terms](#copyright-and-terms)
 
+<a href="media/poster.en.jpg"><img src="media/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](media/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
@@ -99,7 +103,7 @@ The source, a code walk-through on a call, the architecture, the decision record
 
 ## Public versus private
 
-The application source, real records, prompts and configuration live in a private repository. This repository is a sanitised portfolio edition and does not share Git history with the private implementation: this README, a synthetic demo, the film and the screens. No personal data is published here. The [Run Explorer](https://lifeops.evanh.dev/) shows one pipeline on fictional data, with key excerpts of the code that ran.
+The application source, real records, prompts and configuration live in a private repository. This repository is a sanitised portfolio edition and does not share Git history with the private implementation: this README, the poster, a synthetic demo, the film and the screens. No personal data is published here. The [Run Explorer](https://lifeops.evanh.dev/) shows one pipeline on fictional data, with key excerpts of the code that ran.
 
 ## Copyright and terms
 

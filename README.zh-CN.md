@@ -34,6 +34,10 @@
 
 展示版：示例数据，源码不公开。源码和代码导览可约看：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。→ [公开版与私有版边界](#公开版与私有版边界) · [版权与条款](#版权与条款)
 
+<a href="media/poster.zh.jpg"><img src="media/poster.zh.jpg" width="300" alt="一页海报"></a>
+
+**一页海报** · [English](media/poster.en.jpg)
+
 > [!IMPORTANT]
 > **想看完整的项目材料？** 设计说明、结构图、数据和关键代码都在里面。如果你有我的简历，点简历里的“Project notes”就能直接查看；也可以留个邮箱，我给你开通。
 >
@@ -99,7 +103,7 @@ LifeOps Atlas 用同一个数据库回答这些问题，并把每条信息的来
 
 ## 公开版与私有版边界
 
-应用源码、真实记录、提示词和配置都在私有仓库里。本仓库是经过筛选的作品集展示版，与私有实现**没有共享 Git 历史**，只放这份 README、合成数据演示、短片和页面截图。不公开任何个人数据。[Run Explorer 运行回放](https://lifeops.evanh.dev/zh/)用虚构数据展示一条流水线，附上当时运行的代码中的关键片段。
+应用源码、真实记录、提示词和配置都在私有仓库里。本仓库是经过筛选的作品集展示版，与私有实现**没有共享 Git 历史**，只放这份 README、海报、合成数据演示、短片和页面截图。不公开任何个人数据。[Run Explorer 运行回放](https://lifeops.evanh.dev/zh/)用虚构数据展示一条流水线，附上当时运行的代码中的关键片段。
 
 ## 版权与条款
 
