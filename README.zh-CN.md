@@ -16,7 +16,7 @@
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="media/film-preview.jpg" alt="短片"></a><br><b>短片</b> · 1:04</td>
+<td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="media/film-preview.jpg" alt="短片"></a><br><b>短片</b> · 1:34</td>
 <td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/"><img src="media/demo-today.png" alt="合成数据演示"></a><br><b>合成数据演示</b></td>
 </tr>
 <tr>

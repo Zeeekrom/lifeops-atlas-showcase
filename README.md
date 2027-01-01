@@ -16,7 +16,7 @@ A personal operations system: one checked record of contacts, follow-ups and opp
 
 <table>
 <tr>
-<td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="media/film-preview.jpg" alt="Short film"></a><br><b>Short film</b> · 1:04</td>
+<td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/video/"><img src="media/film-preview.jpg" alt="Short film"></a><br><b>Short film</b> · 1:34</td>
 <td align="center" width="50%"><a href="https://zeeekrom.github.io/lifeops-atlas-showcase/"><img src="media/demo-today.png" alt="Synthetic demo"></a><br><b>Synthetic demo</b></td>
 </tr>
 <tr>

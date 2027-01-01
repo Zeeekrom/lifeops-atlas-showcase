@@ -3,22 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LifeOps Atlas · 64-second film</title>
+<title>LifeOps Atlas · 94-second film</title>
 <link rel="stylesheet" href="../legal.css">
 <script defer src="../legal.js"></script>
-<meta name="description" content="A 64-second film about LifeOps Atlas, shown on the synthetic demo. Your people, events and follow-ups, in one place.">
+<meta name="description" content="A 94-second film about LifeOps Atlas, shown on the synthetic demo. One page a day. AI drafts, I decide.">
 <meta property="og:type" content="video.other">
-<meta property="og:title" content="LifeOps Atlas · 64-second film">
-<meta property="og:description" content="Your people, events and follow-ups, in one place. Shown on the synthetic demo.">
-<meta property="og:image" content="https://zeeekrom.github.io/lifeops-atlas-showcase/video/poster.jpg">
-<meta property="og:video" content="https://zeeekrom.github.io/lifeops-atlas-showcase/video/lifeops-atlas-film.mp4">
+<meta property="og:title" content="LifeOps Atlas · 94-second film">
+<meta property="og:description" content="One page a day. AI drafts, I decide. Shown on the synthetic demo.">
+<meta property="og:image" content="https://zeeekrom.github.io/lifeops-atlas-showcase/video/poster.jpg?v=2">
+<meta property="og:video" content="https://zeeekrom.github.io/lifeops-atlas-showcase/video/lifeops-atlas-film.mp4?v=2">
 <meta property="og:video:type" content="video/mp4">
 <meta property="og:video:width" content="1920">
 <meta property="og:video:height" content="1080">
 <style>
-  html, body { margin: 0; height: 100%; background: #0b1a26; }
+  html, body { margin: 0; height: 100%; background: #eef8f5; }
   body { display: flex; flex-direction: column; }
-  video { flex: 1; width: 100vw; min-height: 0; object-fit: contain; background: #0b1a26; display: block; }
+  .film { position: relative; flex: 1; min-height: 0; }
+  video { width: 100%; height: 100%; object-fit: contain; background: #eef8f5; display: block; }
+  .play { position: absolute; left: 50%; top: 50%; width: clamp(76px, 11vw, 150px); aspect-ratio: 1; transform: translate(-50%, -50%); padding: 0; cursor: pointer;
+    border: 4px solid #fff; border-radius: 50%; background: rgba(12, 14, 18, .55); backdrop-filter: blur(8px); box-shadow: 0 8px 40px rgba(0, 0, 0, .35); }
+  .play:hover { background: rgba(12, 14, 18, .75); } .play[hidden] { display: none; }
+  .play svg { display: block; width: 46%; margin: auto; transform: translateX(8%); fill: #fff; }
   .zk-legal { flex: none; margin: 0; padding: 10px 16px 12px; background: #101215; border-top: 1px solid #2a2e35;
     color: #c3c8cf; font: 13px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; }
   .zk-legal p { margin: 2px 0; }
@@ -27,7 +32,15 @@
 </style>
 </head>
 <body>
-<video src="lifeops-atlas-film.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+<div class="film">
+<video src="lifeops-atlas-film.mp4?v=2" poster="poster.jpg?v=2" controls playsinline preload="metadata"></video>
+<button class="play" type="button" aria-label="Play the film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 1.5v21L23 12z"/></svg></button>
+<script>
+  const film = document.querySelector("video"), play = document.querySelector(".play");
+  play.hidden = false; play.onclick = () => film.play();
+  film.addEventListener("play", () => { play.hidden = true; }); film.addEventListener("ended", () => { play.hidden = false; });
+</script>
+</div>
 <footer class="zk-legal" id="atlas-legal-footer">
   <p lang="en">© 2026 LifeOps Atlas. All rights reserved. · <a href="../terms/?lang=en">Terms, licences and privacy</a> · <a href="https://github.com/Zeeekrom/lifeops-atlas-showcase">About the project</a></p>
   <p class="zk-credits">Third-party credits (voice, music, fonts, data) are listed in the terms.</p>

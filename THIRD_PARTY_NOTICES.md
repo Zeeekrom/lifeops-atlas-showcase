@@ -17,12 +17,12 @@ integrations does not relicense their software or include it in this repository.
 
 ## The film / 短片
 
-The 64-second film's music was written for it in code, with no samples or other
+The 94-second film's music was written for it in code, with no samples or other
 recordings. Its sound effects are procedural sounds supplied with the Guizang
 product video starter kit (Copyright 2026 op7418, AGPL-3.0). On-screen text is
 set in Inter (The Inter Project Authors, SIL Open Font License 1.1).
 
-64 秒短片的配乐是用代码为它写的，没有采样，也没有他人录音。音效是归藏 product video
+94 秒短片的配乐是用代码为它写的，没有采样，也没有他人录音。音效是归藏 product video
 起步工程自带的程序生成音效（© 2026 op7418，AGPL-3.0）。画面文字的字体是 Inter
 （The Inter Project Authors，SIL Open Font License 1.1）。
 
